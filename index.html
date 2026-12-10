@@ -1562,5 +1562,27 @@
       }
     });
   </script>
+  <!-- BEGIN CHATWOOT LIVE CHAT: remove this entire block to undo integration -->
+  <script>
+    window.chatwootSettings = {"position":"right","type":"standard","launcherTitle":""};
+    (function(d,t) {
+      if (d.getElementById("razz-chatwoot-sdk") || window.chatwootSDK || window.$chatwoot) return;
+      var BASE_URL="https://chatwootrp.onrender.com";
+      var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+      g.id="razz-chatwoot-sdk";
+      g.src=BASE_URL+"/packs/js/sdk.js";
+      g.async=true;
+      g.onload=function(){
+        if (!window.$chatwoot && window.chatwootSDK) {
+          window.chatwootSDK.run({
+            websiteToken: "XzZbyXFsk9af3K111s4rHb4p",
+            baseUrl: BASE_URL
+          });
+        }
+      };
+      s.parentNode.insertBefore(g,s);
+    })(document,"script");
+  </script>
+  <!-- END CHATWOOT LIVE CHAT -->
 </body>
 </html>
